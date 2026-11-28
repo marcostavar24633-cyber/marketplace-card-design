@@ -314,14 +314,6 @@ body>.dark footer{border-top:0}
 <style id="portfolio-full-series">
 @media(min-width:801px){#work .case[data-case] .case-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:541px) and (max-width:800px){#work .case[data-case] .case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style><style id="brief-reference-style">
-.brief-references{min-width:0;display:grid;gap:8px}
-.brief-references p{font-size:.88rem;color:#574638}
-.brief-references input[type=file]::file-selector-button{font:inherit;padding:.45rem .65rem;margin-inline-end:.55rem;border:1px solid #ac9270;border-radius:8px;color:#3c2b19;background:#eee1c9;cursor:pointer}
-.reference-previews{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,96px),1fr));gap:10px;list-style:none;margin:0;padding:0}
-.reference-previews li{min-width:0}
-.reference-previews img{width:100%;height:90px;object-fit:contain;background:#f5ebdf}
-.reference-previews span{display:block;font-size:.77rem;overflow-wrap:anywhere;margin-top:4px}
 </style>
 <style id="review-layout">
 .hero-offer,.hero-actions{display:flex;flex-wrap:wrap;gap:9px 12px;align-items:center}
@@ -392,7 +384,7 @@ body>.dark footer{border-top:0}
 <li><strong>Детали раскрываются дальше.</strong> Устройство крышки и пробки показано на отдельном слайде серии.</li>
 </ul>
 </details>
-<div class="hero-actions comparison-series"><a class="cta" href="#brief-reference-photos">Добавить фото в бриф</a><a class="plain" href="#work" data-open="thermos">Посмотреть серию</a></div>
+<div class="hero-actions comparison-series"><a class="cta" href="#brief">Заполнить бриф</a><a class="plain" href="#work" data-open="thermos">Посмотреть серию</a></div>
 </section>
 <section class="dark section" id="work"><div class="wrap"><h2>От обложки до деталей</h2><p class="intro">Пять демонстрационных проектов по шесть слайдов. Выберите товар или задачу и посмотрите серию целиком.</p>
 <div class="controls" aria-label="Выбрать пример по задаче"><button class="pick" data-task="thermos" aria-pressed="false">Выделить товар в выдаче</button><button class="pick" data-task="earbuds" aria-pressed="false">Объяснить характеристики</button><button class="pick" data-task="sneakers" aria-pressed="false">Обновить серию</button></div>
@@ -418,7 +410,7 @@ body>.dark footer{border-top:0}
 <p class="intro">Обработка фото входит в оба пакета как подарок. Стоимость остальных дополнительных услуг согласуем до начала работы.</p>
 <div class="intake-grid addon-grid">
  <article><h3>Продающий текст для карточки</h3><p>Подготовим описание товара: кому он подходит, чем отличается и как им пользоваться. Выделим преимущества, которые можно подтвердить, и предложим короткие формулировки для слайдов.</p><a class="plain" href="#brief-addons" data-addon="copy">Добавить в бриф</a></article>
- <article class="photo-bonus"><span class="bonus-label">В подарок</span><h3>Обработка фото товара</h3><p>В пакетах на 3 и 5 слайдов подготовим предоставленные снимки к оформлению: скорректируем свет, кадрирование или фон по согласованию.</p><a class="plain" href="#brief-reference-photos">Добавить фото в бриф</a></article>
+ <article class="photo-bonus"><span class="bonus-label">В подарок</span><h3>Обработка фото товара</h3><p>В пакетах на 3 и 5 слайдов подготовим предоставленные снимки к оформлению: скорректируем свет, кадрирование или фон по согласованию.</p><a class="plain" href="#brief">Заполнить бриф</a></article>
  <article><h3>Новый товар в том же стиле</h3><p>Оформим следующий товар по визуальной системе вашей карточки. Приложите ссылку на предыдущую работу и фото нового товара.</p><a class="plain" href="#brief-addons" data-addon="series">Добавить в бриф</a></article>
  <article><h3>Дополнительные правки</h3><p>Если после согласования нужно изменить композицию, тексты или материалы, обсудим объём изменений и стоимость.</p><a class="plain" href="#brief-addons" data-addon="revisions">Добавить в бриф</a></article>
 </div>
@@ -445,15 +437,8 @@ body>.dark footer{border-top:0}
 <label><input type="checkbox" name="addons" id="addon-series" value="Новый товар в том же стиле">Новый товар в том же стиле</label>
 <label><input type="checkbox" name="addons" id="addon-revisions" value="Дополнительные правки">Дополнительные правки</label>
 </fieldset>
-<div class="brief-references">
- <label for="brief-reference-photos">Фото товара и референсы</label>
- <input id="brief-reference-photos" name="references" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/avif" multiple aria-describedby="brief-reference-help">
- <p id="brief-reference-help">Приложите фото товара или примеры дизайна. <strong>Нет референса?</strong> Достаточно обычного фото, даже снятого на телефон. Мы обработаем снимок, предложим оформление и сделаем на его основе карточки.</p>
- <button class="plain" type="button" id="brief-clear-photos" hidden>Убрать фото</button>
- <ul class="reference-previews" aria-label="Выбранные фото"></ul>
- <p id="brief-reference-status" role="status"></p>
-</div>
-<div class="brief-actions"><button class="cta" type="submit">Скачать бриф в TXT</button><button class="plain" id="brief-telegram" type="submit" aria-describedby="brief-telegram-help">Отправить в Telegram</button></div><p id="brief-telegram-help">Бриф копируется при открытии Telegram. Выберите чат и отправьте готовый текст. Если он не подставится, вставьте его из буфера обмена. Выбранные фото прикрепите к сообщению в Telegram.</p><p id="brief-status" role="status"></p></form></div></section></main>
+
+<div class="brief-actions"><button class="cta" type="submit">Скачать бриф в TXT</button><button class="plain" id="brief-telegram" type="submit" aria-describedby="brief-telegram-help">Отправить в Telegram</button></div><p id="brief-telegram-help">Бриф копируется при открытии Telegram. Выберите чат и отправьте готовый текст. Если он не подставится, вставьте его из буфера обмена. Фото товара и референсы можно отправить в чате вместе с брифом.</p><p id="brief-status" role="status"></p></form></div></section></main>
 <div class="dark"><footer class="wrap">Дизайн товарных карточек · демонстрационное портфолио</footer></div>
 <script>
 const reasons={thermos:'Термос. На маленьком экране первым читается силуэт товара и короткий заголовок.',earbuds:'Наушники. Дополнительные кадры объясняют посадку, детали и комплектацию.',sneakers:'Кроссовки. Общий вид, использование и конструкцию можно распределить по отдельным кадрам.'};
@@ -504,37 +489,6 @@ function copyBriefText(text){
  if(!navigator.clipboard?.writeText)return Promise.resolve(fallback());
  return navigator.clipboard.writeText(text).then(()=>true,()=>fallback());
 }
-const referenceInput=form.querySelector('#brief-reference-photos');
-const referenceList=form.querySelector('.reference-previews');
-const clearReferences=form.querySelector('#brief-clear-photos');
-const referenceStatus=form.querySelector('#brief-reference-status');
-let previewUrls=[];
-function renderReferences(){
- previewUrls.forEach(url=>URL.revokeObjectURL(url));
- previewUrls=[];
- referenceList.replaceChildren();
- const selected=Array.from(referenceInput.files);
- selected.forEach(file=>{
-  const item=document.createElement('li');
-  const preview=document.createElement('img');
-  const caption=document.createElement('span');
-  preview.alt='';
-  preview.loading='lazy';
-  preview.src=URL.createObjectURL(file);
-  previewUrls.push(preview.src);
-  caption.textContent=file.name;
-  item.append(preview,caption);
-  referenceList.append(item);
- });
- clearReferences.hidden=selected.length===0;
- referenceStatus.textContent=selected.length ? 'Выбрано фото: '+selected.length : '';
-}
-referenceInput.addEventListener('change',renderReferences);
-clearReferences.addEventListener('click',()=>{
- referenceInput.value='';
- renderReferences();
- referenceInput.focus();
-});
 document.querySelectorAll('[data-addon]').forEach(link=>link.addEventListener('click',()=>{
  const option=document.getElementById('addon-'+link.dataset.addon);
  if(option){
@@ -552,8 +506,6 @@ form.addEventListener('submit',event=>{
  const preserve=data.get('preserve').trim();
  if(priority)lines.push('Главный акцент: '+priority);
  if(preserve)lines.push('Сохранить на фото: '+preserve);
- const files=Array.from(referenceInput.files);
- if(files.length)lines.push('Фото для референса (прикрепить отдельно):',...files.map(file=>'- '+file.name));
  const text=lines.join(String.fromCharCode(10));
  if(event.submitter?.id==='brief-telegram'){
   const copied=copyBriefText(text);
